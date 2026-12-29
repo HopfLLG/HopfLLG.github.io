@@ -40,11 +40,11 @@ progress::-moz-progress-bar{background:#f0a52b;border-radius:7px}
 <noscript>Das Spiel braucht JavaScript. Bitte im Browser einschalten.</noscript>
 <script>
 // Dateinamen mit Fassung: der Browser mischt nie alte und neue Teile
-const FASSUNG = "40d32535", holen = window.fetch.bind(window);
+const FASSUNG = "83650374", holen = window.fetch.bind(window);
 window.fetch = (u, o) => holen(typeof u === "string" && /^index\.(pck|wasm)$/.test(u) ? u + "?v=" + FASSUNG : u, o);
 if ("serviceWorker" in navigator && isSecureContext) navigator.serviceWorker.register("sw.js").catch(() => {});
 </script>
-<script src="index.js?v=40d32535"></script>
+<script src="index.js?v=83650374"></script>
 <script>
 const $ = (i) => document.getElementById(i);
 let fertig = false, zuletzt = Date.now();
@@ -54,7 +54,7 @@ if (!fehlt) fehler("Ein Teil des Spiels wurde nicht geladen. Prüfe die Internet
 else if (fehlt.length) { console.error(fehlt.join()); fehler("Dieser Browser kann das Spiel nicht zeigen. Nimm ein aktuelles Safari, Chrome, Edge oder Firefox."); }
 else {
   const uhr = setInterval(() => { if (Date.now() - zuletzt > 15000) $("text").textContent = "Das Netz ist gerade langsam. Bitte warten."; }, 3000);
-  new Engine({"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":14872908,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4}).startGame({ onProgress(da, alle) {
+  new Engine({"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":14939016,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4}).startGame({ onProgress(da, alle) {
     zuletzt = Date.now();
     if (!(alle > 0)) return;
     $("wert").value = 100 * da / alle;

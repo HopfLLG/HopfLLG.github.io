@@ -80,6 +80,8 @@ Material von Poly Haven:
 
 Figuren im Animationsfilm-Stil: KI-Bilder, erzeugt mit Canva ([AI Product Terms](https://www.canva.com/policies/ai-product-terms/)), danach selbst freigestellt, zusammengesetzt und bewegt.
 
+Gegenstände in der Inventarleiste: eigene Modelle, gerechnet mit `blender/gegenstaende.py`.
+
 Stimmen: künstlich, erzeugt mit [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS), Apache 2.0.
 
 Geräusche: Aufnahmen von Joseph Sardin, [BigSoundBank](https://bigsoundbank.com/licenses.html), CC0 (Liste in `werkzeuge/geraeusche.json`); Pfiff, Netz, Pfosten, Glöckchen, Wind, Kugeln, Würfe und Wasserplatscher ohne Eintrag in dieser Liste selbst erzeugt (`werkzeuge/klang_bauen.py`).
